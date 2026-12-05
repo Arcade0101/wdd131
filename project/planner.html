@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workout Planner &amp; Log | Osaka Street Fitness</title>
+  <meta name="description" content="Log your outdoor calisthenics and running workouts in Osaka and save your training sessions locally in your browser.">
+  <meta name="author" content="Mudandi Arcade">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/project.css">
+  <script src="scripts/project.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">OSAKA <span>STREET FITNESS</span></a>
+      <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="parks.html">Parks &amp; Loops</a></li>
+          <li><a href="planner.html" class="active">Workout Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h1>Outdoor Workout Planner &amp; Session Log</h1>
+      <p>Record your bodyweight sets, park location, and run distance. Saved entries stay stored in your browser so you can track weekly consistency.</p>
+    </section>
+
+    <div class="two-col">
+      <section class="panel">
+        <h2>Log a Training Session</h2>
+        <form id="workout-form">
+          <div class="form-group">
+            <label for="spot-name">Osaka Park or Training Spot</label>
+            <input type="text" id="spot-name" name="spot-name" placeholder="e.g., Osaka Castle Park" required>
+          </div>
+
+          <div class="form-group">
+            <label for="workout-focus">Training Focus</label>
+            <select id="workout-focus" name="workout-focus" required>
+              <option value="Upper Body Calisthenics">Upper Body Calisthenics (Pull-ups &amp; Push-ups)</option>
+              <option value="Full-Body Park Circuit">Full-Body Park Circuit</option>
+              <option value="River Loop Run">River Loop Run</option>
+              <option value="Core &amp; Mobility">Core &amp; Mobility</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="duration">Duration (Minutes)</label>
+            <input type="number" id="duration" name="duration" min="5" max="240" placeholder="35" required>
+          </div>
+
+          <div class="form-group">
+            <label for="workout-notes">Sets, Reps, or Distance Notes</label>
+            <textarea id="workout-notes" name="workout-notes" rows="4" placeholder="e.g., 4x12 pull-ups, 4x25 push-ups, 3 km jog" required></textarea>
+          </div>
+
+          <button type="submit" class="btn">Save Session</button>
+          <p id="form-status" class="status-msg" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Saved Training Log</h2>
+        <p id="log-summary"></p>
+        <ul id="workout-list" class="log-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="current-year">2026</span> Osaka Street Fitness | Mudandi Arcade | <a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>

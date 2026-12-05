@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parks &amp; Running Loops | Osaka Street Fitness</title>
+  <meta name="description" content="Filter Osaka public parks by calisthenics bars, running loops, ward location, and nearest train station.">
+  <meta name="author" content="Mudandi Arcade">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/project.css">
+  <script src="scripts/project.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">OSAKA <span>STREET FITNESS</span></a>
+      <button type="button" id="menu-btn" class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <nav aria-label="Main navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="parks.html" class="active">Parks &amp; Loops</a></li>
+          <li><a href="planner.html">Workout Planner</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h1>Osaka Parks &amp; Running Loops Directory</h1>
+      <p>Filter outdoor training spots by equipment type to match your session goals and nearest Osaka train line.</p>
+      <div class="filter-bar" role="group" aria-label="Filter training spots">
+        <button type="button" class="filter-btn active" data-filter="all">All Locations</button>
+        <button type="button" class="filter-btn" data-filter="calisthenics">Calisthenics Bars</button>
+        <button type="button" class="filter-btn" data-filter="running">Running Loops</button>
+        <button type="button" class="filter-btn" data-filter="both">Bars + Running</button>
+      </div>
+      <p id="spot-count" aria-live="polite"></p>
+    </section>
+
+    <section aria-label="Filtered park list">
+      <div id="parks-container" class="card-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="current-year">2026</span> Osaka Street Fitness | Mudandi Arcade | <a href="references.html">References</a></p>
+  </footer>
+</body>
+</html>
